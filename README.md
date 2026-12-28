@@ -1,76 +1,99 @@
-<h1>Willian Dantas <samp>· mrDantxs</samp></h1>
+<a href="https://github.com/mrDantxs">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=00E599&vCenter=true&width=560&height=44&lines=Willian+Dantas+%2F%2F+mrDantxs;Full-Stack+%C2%B7+Mobile+%C2%B7+IoT;Construindo+r%C3%A1pido+%26+vibecodando+muito." alt="Willian Dantas // mrDantxs" />
+</a>
 
 <p>
-  <strong>Software Developer</strong> &nbsp;·&nbsp; Full-Stack, Mobile &amp; IoT &nbsp;·&nbsp; Araçatuba, SP (ele/dele)
+  <a href="https://www.linkedin.com/in/willian-dantas-49a206171/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=00E599" alt="LinkedIn" />
+  </a>
+  <a href="mailto:novamentewil@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=00E599" alt="Email" />
+  </a>
+  <a href="https://instagram.com/willian.dnts" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-161B22?style=flat-square&logo=instagram&logoColor=00E599" alt="Instagram" />
+  </a>
+  <img src="https://img.shields.io/badge/Ara%C3%A7atuba%2C%20SP-161B22?style=flat-square&logo=googlemaps&logoColor=00E599" alt="Araçatuba, SP" />
 </p>
 
-<p>
-  <a href="https://www.linkedin.com/in/willian-dantas-49a206171/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:novamentewil@gmail.com">novamentewil@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/willian.dnts">Instagram</a>
-</p>
+```ts
+const mrDantxs = {
+  nome: "Willian Dantas",
+  pronomes: "ele/dele",
+  formacao: "ADS @ Fatec Araçatuba",
+  curteFazer: ["APIs & Backends", "Apps Mobile", "Automações", "IoT & Hardware"],
+  workflow: "boas práticas + vibecodando muito com IA",
+  sideQuests: ["homelab em Linux", "segurança de dados", "impressão 3D"],
+};
+```
 
 <br />
 
-Desenvolvo sistemas de ponta a ponta — da API ao aplicativo mobile, passando por automação e integração com hardware e sensores. Formado em **Análise e Desenvolvimento de Sistemas** pela **Fatec Araçatuba**, hoje concentro meus estudos e projetos em **arquitetura backend**, **prototipagem rápida assistida por IA** e **segurança de dados**.
+### `//` O que sai daqui
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>⚡ Web, Mobile &amp; Backends</strong><br /><br />
+      Sistemas completos do banco de dados até a tela — APIs robustas, painéis web e apps multiplataforma tirados do papel rápido.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🔌 Código no Mundo Físico</strong><br /><br />
+      Integração de software com sensores Wi-Fi, tomadas inteligentes, microcontroladores, automações e terminais dedicados.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🛡️ Infra, Linux &amp; Segurança</strong><br /><br />
+      Servidor pessoal rodando em Linux, containers Docker e laboratórios práticos de redes e segurança de dados.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🧪 Prototipagem &amp; Maker</strong><br /><br />
+      Da ideia ao MVP funcional usando fluxos modernos com IA — e, quando dá vontade, imprimindo peças e projetos em 3D.
+    </td>
+  </tr>
+</table>
 
-### Projetos em destaque
+<br />
 
-| Projeto | Problema / Escopo | Stack principal | Status |
-| :--- | :--- | :--- | :--- |
-| **controlCold** | Telemetria e monitoramento de temperatura para freezers e câmaras frias comerciais via sensores Wi-Fi | Python, SQLAlchemy, Tuya / Ekaza | Em evolução |
-| **Smart POS & Backoffice** | App Android nativo para terminal de pagamento (Positivo L400) integrado à retaguarda web de estoque e fiscal | Kotlin, NestJS, TypeORM, PostgreSQL, React | Em desenvolvimento |
-| **Box Autônomo (MVP)** | Automação de aluguel e liberação com tomadas inteligentes, travas eletrônicas, interface kiosk e pinpad | Node.js, TypeScript, IoT | MVP |
-| **Ponto Geolocalizado** | Controle de jornada multiplataforma com geofencing e acompanhamento em tempo real | React Native (Expo), Supabase | Em desenvolvimento |
-| **FatecNetwork / Lab Scheduler** | Modelagem relacional e sistema web de agendamento para laboratórios acadêmicos | Node.js, TypeScript, TypeORM, PostgreSQL, Docker | Acadêmico |
+### `//` Caixa de ferramentas
 
-<sub><i>* Projetos em andamento ou privados — substitua pelos links dos repositórios à medida que forem publicados.</i></sub>
+**Linguagens**  
+<kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>Kotlin</kbd> <kbd>Java</kbd> <kbd>C++</kbd>
 
----
+**Frameworks &amp; Mobile**  
+<kbd>Node.js</kbd> <kbd>NestJS</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>React Native</kbd> <kbd>Expo</kbd>
 
-### Stack &amp; Ferramentas
+**Dados &amp; Infra**  
+<kbd>PostgreSQL</kbd> <kbd>TypeORM</kbd> <kbd>SQLAlchemy</kbd> <kbd>Supabase</kbd> <kbd>Docker</kbd> <kbd>Linux</kbd> <kbd>Git</kbd>
 
-| Camada | Tecnologias |
-| :--- | :--- |
-| **Backend &amp; APIs** | TypeScript · Node.js · NestJS · TypeORM · Python · SQLAlchemy · Java |
-| **Frontend &amp; Mobile** | React · Next.js · React Native (Expo) · Kotlin (Android) |
-| **Dados &amp; Infra** | PostgreSQL · Supabase · Docker · Linux (Ubuntu Server / Kali) · Git &amp; GitHub |
-| **Automação &amp; IoT** | Playwright · Pillow · Arduino (C++) · Raspberry Pi · Tuya / Ekaza |
-| **Segurança &amp; Fluxo** | Laboratórios de cibersegurança · Fluxos de desenvolvimento assistidos por IA |
+**Automação &amp; Hardware**  
+<kbd>Playwright</kbd> <kbd>Arduino</kbd> <kbd>Raspberry Pi</kbd> <kbd>IoT / Sensores</kbd> <kbd>Kali Labs</kbd>
 
----
+<br />
 
-### Atividade no GitHub
+### `//` Atividade
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrDantxs/mrDantxs/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrDantxs/mrDantxs/output/github-contribution-grid-snake.svg" />
+  <img alt="Gráfico de Contribuições Snake" src="https://raw.githubusercontent.com/mrDantxs/mrDantxs/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+<br />
 
 <p align="left">
   <a href="https://github.com/mrDantxs">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mrDantxs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=3fb950&rank_icon=github" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=mrDantxs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=656d76&icon_color=1a7f37&rank_icon=github" />
-      <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrDantxs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=3fb950&rank_icon=github" alt="Estatísticas do GitHub" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mrDantxs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=00E599&icon_color=00E599&text_color=C9D1D9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=mrDantxs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=059669&icon_color=059669&text_color=24292F" />
+      <img height="155" src="https://github-readme-stats.vercel.app/api?username=mrDantxs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=00E599&icon_color=00E599&text_color=C9D1D9" alt="Estatísticas do GitHub" />
     </picture>
   </a>
   <a href="https://github.com/mrDantxs">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mrDantxs&layout=donut&langs_count=6&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mrDantxs&layout=donut&langs_count=6&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=656d76" />
-      <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrDantxs&layout=donut&langs_count=6&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" alt="Linguagens mais utilizadas" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mrDantxs&layout=donut&langs_count=6&hide_border=true&bg_color=00000000&title_color=00E599&text_color=C9D1D9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mrDantxs&layout=donut&langs_count=6&hide_border=true&bg_color=00000000&title_color=059669&text_color=24292F" />
+      <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrDantxs&layout=donut&langs_count=6&hide_border=true&bg_color=00000000&title_color=00E599&text_color=C9D1D9" alt="Linguagens mais utilizadas" />
     </picture>
   </a>
 </p>
-
-<details>
-  <summary><sub>Ver gráfico de contribuições (snake)</sub></summary>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrDantxs/mrDantxs/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrDantxs/mrDantxs/output/github-contribution-grid-snake.svg" />
-    <img alt="Gráfico de Contribuições Snake" src="https://raw.githubusercontent.com/mrDantxs/mrDantxs/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</details>
-
----
-
-<sub>Aberto a trocas técnicas, colaborações em software/IoT e oportunidades em desenvolvimento ou segurança de dados.</sub>
